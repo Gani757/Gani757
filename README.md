@@ -2,7 +2,7 @@
 - 👀 I’m interested in **Data Analytics**, **Python**, and **Business Intelligence**  
 - 🌱 I’m currently learning **Python,statistics, Pandas, matplotlib, seaborn and NumPy, PowerBI**, **DATA ANALYSIS USING PYTHON**
 - 💞️ I’m looking to collaborate on **data analysis projects and beginner-friendly open source**  
-- 📫 How to reach me: [7093299525ok@gmail.com
+- 📫 How to reach me: [nenavathganesh0043@gmail.com
 ] or [www.linkedin.com/in/nenavath-ganesh-ba0635231]  
 - 😄 Pronouns: He/Him  
 - ⚡ Fun fact: I love turning messy data into meaningful insights!
